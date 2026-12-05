@@ -15,7 +15,7 @@ group :development, :test do
   gem 'pry'
   gem 'rake'
   gem 'rspec'
-  gem 'rubocop', '1.82.0'
+  gem 'rubocop', '1.93.0'
   gem 'rubocop-rake'
   gem 'rubocop-rspec'
   gem 'yard'

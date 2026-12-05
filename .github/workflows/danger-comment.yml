@@ -13,4 +13,4 @@ permissions:
 jobs:
   comment:
     if: github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure'
-    uses: numbata/danger-pr-comment/.github/workflows/danger-comment.yml@58e325dd25ef3e26cdcd60c97e6ec7848a7d7fdf
+    uses: numbata/danger-pr-comment/.github/workflows/danger-comment.yml@a7d6bb43cf3b6e01e703ca3f98fcd3e535ef121a # v0.1.1
