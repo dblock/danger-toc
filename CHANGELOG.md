@@ -3,6 +3,7 @@
 ### 0.3.1 (Next)
 
 * [#22](https://github.com/dblock/danger-toc/pull/22): Upgrade rubocop to 1.93.0 and pin the Danger workflows to danger-pr-comment v0.1.1 - [@dblock](https://github.com/dblock).
+* [#23](https://github.com/dblock/danger-toc/pull/23): Upgrade actions/checkout to v7 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.3.0 (2026-10-20)
